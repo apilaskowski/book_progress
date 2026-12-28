@@ -1986,5 +1986,68 @@
     ],
     "cover_url": "covers/osiedle-marzen.jpg",
     "notes": "Komisarz Jakub Mortka #4 (Wydawnictwo Marginesy)"
+  },
+  {
+    "id": "of-all-the-sniffs-i-love-the-most",
+    "title": "Of All the Sniffs I Love the Most",
+    "author": "Tucker Budzyn",
+    "format": "book",
+    "isbn": "979-8-95103502-8",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "pages": 40,
+    "word_count": 500,
+    "audio_length_minutes": null,
+    "language": "English",
+    "rating": null,
+    "genres": [
+      "Illustrated",
+      "Humor",
+      "Fiction"
+    ],
+    "cover_url": "covers/of-all-the-sniffs-i-love-the-most.jpg",
+    "notes": "Cedar & Stone Publishing House (Hardcover), il. Keri Green"
+  },
+  {
+    "id": "the-eye-of-the-bedlam-bride",
+    "title": "The Eye of the Bedlam Bride",
+    "author": "Matt Dinniman",
+    "format": "book",
+    "isbn": "978-0-593-95601-4",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-24",
+    "pages": 832,
+    "word_count": 250000,
+    "audio_length_minutes": null,
+    "language": "English",
+    "rating": null,
+    "genres": [
+      "LitRPG",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "cover_url": "covers/kasia-the-eye-of-the-bedlam-bride.jpg",
+    "notes": "Dungeon Crawler Carl Book 6 (Ace Hardcover)"
+  },
+  {
+    "id": "na-wschod-od-edenu",
+    "title": "Na wschód od Edenu",
+    "author": "John Steinbeck",
+    "format": "book",
+    "isbn": "978-83-8295-026-7",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-28",
+    "pages": 848,
+    "word_count": 225000,
+    "audio_length_minutes": null,
+    "language": "Polish",
+    "rating": null,
+    "genres": [
+      "Classics",
+      "Historical Fiction",
+      "Fiction"
+    ],
+    "cover_url": "covers/na-wschod-od-edenu.jpg",
+    "notes": "Prószyński i S-ka (oprawa twarda, tłum. Bronisław Zieliński)"
   }
 ]
