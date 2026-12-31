@@ -4383,5 +4383,25 @@
     ],
     "cover_url": "covers/a-parade-of-horribles.jpg",
     "notes": "Dungeon Crawler Carl Book 8 (Ace Hardcover)"
+  },
+  {
+    "id": "harry-potter-and-the-philosophers-stone-4",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "format": "audiobook",
+    "isbn": null,
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-31",
+    "pages": null,
+    "word_count": null,
+    "audio_length_minutes": 505,
+    "language": "English",
+    "rating": null,
+    "genres": [
+      "Fantasy",
+      "Young Adult"
+    ],
+    "cover_url": "covers/harry-potter-and-the-philosophers-stone-4.jpg",
+    "notes": "Harry Potter #1 (Pottermore Publishing, read by Stephen Fry)"
   }
 ]
