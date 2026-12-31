@@ -4362,5 +4362,26 @@
     ],
     "cover_url": "covers/of-all-the-sniffs-i-love-the-most.jpg",
     "notes": "Cedar & Stone Publishing House (Hardcover), il. Keri Green"
+  },
+  {
+    "id": "a-parade-of-horribles",
+    "title": "A Parade of Horribles",
+    "author": "Matt Dinniman",
+    "format": "book",
+    "isbn": "979-8-217-19006-5",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-31",
+    "pages": 704,
+    "word_count": 195000,
+    "audio_length_minutes": null,
+    "language": "English",
+    "rating": null,
+    "genres": [
+      "LitRPG",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "cover_url": "covers/a-parade-of-horribles.jpg",
+    "notes": "Dungeon Crawler Carl Book 8 (Ace Hardcover)"
   }
 ]
